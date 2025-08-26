@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Unidades</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="converter-wrapper">
+        <h1>Conversor de Unidades</h1>
+
+        <div class="input-group">
+            <label for="input-value">Valor:</label>
+            <input type="number" id="input-value" placeholder="Digite o valor">
+        </div>
+
+        <div class="selection-group">
+            <div class="select-box">
+                <label for="from-unit">De:</label>
+                <select id="from-unit">
+                    <option value="celsius">Celsius (°C)</option>
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="km">Quilômetros (km)</option>
+                    <option value="miles">Milhas (mi)</option>
+                    <option value="kg">Quilogramas (kg)</option>
+                    <option value="pounds">Libras (lbs)</option>
+                </select>
+            </div>
+            <div class="select-box">
+                <label for="to-unit">Para:</label>
+                <select id="to-unit">
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="celsius">Celsius (°C)</option>
+                    <option value="miles">Milhas (mi)</option>
+                    <option value="km">Quilômetros (km)</option>
+                    <option value="pounds">Libras (lbs)</option>
+                    <option value="kg">Quilogramas (kg)</option>
+                </select>
+            </div>
+        </div>
+        
+        <button id="convert-btn">Converter</button>
+
+        <div id="result-area" class="result-area">
+            <h2>Resultado:</h2>
+            <p id="result-text">-</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
